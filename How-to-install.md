@@ -9,5 +9,5 @@ Installation:
 If you have a CUDA capable device just type:  
 `$ cmake ..`  
 or to use CPU:  
-`cmake -Duse_cuda=NO ..`  
+`$ cmake -Duse_cuda=NO ..`  
 `$ make`  
