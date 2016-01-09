@@ -6,5 +6,8 @@ Installation:
 `$ cd Mandelbrot-Zoomer-using-OpenCV-and-CUDA`  
 `$ mkdir build`  
 `$ cd build`  
+If you have a CUDA capable device just type:  
 `$ cmake ..`  
+or to use CPU:  
+`cmake -Duse_cuda=NO ..`  
 `$ make`  
